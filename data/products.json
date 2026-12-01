@@ -13,7 +13,7 @@
     "category": "coffee",
     "description": "Kopi, susu, buttercream, banana",
     "price": 10000,
-    "emoji": "data/images/risma2.png"
+    "emoji": <img src="data/images/risma2.png"
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "category": "coffee",
     "description": "Kopi, susu, buttercream, butterscotch",
     "price": 10000,
-    "emoji": "data/images/risma3.png"
+    "emoji": <img src="data/images/risma3.png"
   },
   {
     "id": 4,
