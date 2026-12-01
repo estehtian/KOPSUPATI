@@ -5,7 +5,7 @@
     "category": "coffee",
     "description": "Kopi, susu, buttercream, salted caramel",
     "price": 10000,
-    "emoji": "data/images/risma1.png"
+    "emoji": <img src="data/images/risma1.png"
   },
   {
     "id": 2,
